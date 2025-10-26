@@ -7,7 +7,9 @@
 </head>
 <body>
     <form action="">
-        
+        Username: <input type="text">
+        Email: <input type="email">
+        <input type="submit" value="Send">
     </form>
 </body>
 </html>
